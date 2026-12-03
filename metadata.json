@@ -1,0 +1,6 @@
+{
+  "name": "CivicVoice",
+  "description": "Interactive B1 to C1 workplace English studio for development and community practitioners, centered on 60% speaking and 30% reading practice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
